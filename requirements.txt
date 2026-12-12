@@ -1,0 +1,4 @@
+av==18.1.0
+google-auth>=2.29,<3
+requests>=2.31,<3
+python-dotenv>=1,<2
